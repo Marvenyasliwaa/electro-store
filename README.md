@@ -1,5 +1,9 @@
 # Electro Store – Web-Based Application (HTML, CSS, JavaScript, PHP)
 
+An online electronics store with 28 products in 7 categories, a saved cart and wishlist, checkout with cash / Visa / MasterCard (simulation), and an admin panel to manage the products.
+
+The full project report is in `Electro_Store_Project_Report.docx`.
+
 ## How to run (XAMPP)
 1. Install XAMPP and start **Apache**.
 2. Copy the `electro-store` folder into `C:\xampp\htdocs\`.
@@ -13,11 +17,16 @@
 | `index.php` | Home page (deal-of-the-week ad bar, categories, banner, hot deals, all products), shop page (`?cat=` / `?q=` search), product specs, cart |
 | `checkout.php` | Receives the cart (POST), recalculates prices + 10% discount on the server, delivery form, payment (cash / Visa / MasterCard), saves the order |
 | `contact.php` | Contact information + message form (saved in `data/messages.txt`) |
-| `orders.php` | Shows the saved orders and contact messages |
+| `admin.php` | Admin login and panel: add, edit and delete products, downloads, change password |
+| `orders.php` | All saved orders and total sales (admin only) |
+| `messages.php` | All Contact Us messages (admin only) |
+| `logout.php` | Logs the admin out |
 | `about.php` | About the store: who we are, why shop with us, discount |
 | `includes/header.php`, `includes/footer.php` | Shared header / footer (`include`) |
-| `includes/products.php` | 28 products in 7 categories (PHP array) + helper functions |
+| `includes/products.php` | Loads the products from `data/products.json`, 7 categories, helper functions |
+| `data/products.json` | All products (managed from the admin panel) |
 | `data/orders.txt`, `data/messages.txt` | Saved orders and messages |
+| `data/admin.txt` | Admin password (encrypted) |
 | `images/` | Logo, banner, promo photos; `images/products/` = one photo per product |
 | `css/style.css` | External CSS |
 | `js/store.js` | External JavaScript (cart, specs, DOM) |
@@ -33,11 +42,11 @@
 
 ## Admin panel (admin.php)
 - Products are saved in `data/products.json` (read with `json_decode`, saved with `json_encode`).
-- Log in from the footer link **Admin** (or `admin.php`). Username: `admin`, first password: `admin123` (change it from the admin panel; it is saved encrypted in `data/admin.txt`).
+- Log in from the footer link **Admin** (or `admin.php`). Username: `admin`, first password: `admin123`. Change it from the admin panel after installing; it is saved encrypted in `data/admin.txt`.
 - Orders (`orders.php`) and Contact Us messages (`messages.php`) are separate admin-only pages, opened from the buttons in the admin panel.
-- The admin can: add a new item (name, category, photo, description, price, discount %, stars), change the price and discount of any product, delete products, download the products as a sheet (CSV for Excel) or as JSON, see the orders.
-- Customers cannot open the admin panel or the orders page. `data/.htaccess` stops the data files being opened from the browser on Apache (XAMPP).
-- Sessions (`session_start`, `$_SESSION`), JSON and file upload (`$_FILES`) were added at the user's request (not in Lectures 1-9).
+- The admin can: add a new item (name, category, photo, description, price, discount %, stars), change the price and discount of any product, delete products, download the products as a sheet (CSV for Excel) or as JSON, see the orders and messages.
+- Customers cannot open the admin panel, the orders page or the messages page. `data/.htaccess` stops the data files being opened from the browser on Apache (XAMPP).
+- Sessions (`session_start`, `$_SESSION`), JSON and file upload (`$_FILES`) were added for the admin panel (not in Lectures 1–9).
 
 ## Saved cart and wishlist (cookies)
 - JavaScript saves the cart (`cart=mbair:2|sony:1`) and the wishlist (`wish=xps13|flip6`) in cookies after every change.
