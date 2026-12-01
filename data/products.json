@@ -1,0 +1,416 @@
+{
+    "galaxy": {
+        "name": "Samsung Galaxy A15",
+        "price": 199,
+        "old": 249,
+        "rating": 4,
+        "cat": "phones",
+        "img": "images/products/galaxy.jpg",
+        "specs": {
+            "Screen": "6.5 inch Super AMOLED",
+            "Processor": "MediaTek Helio G99",
+            "RAM": "4 GB",
+            "Storage": "128 GB",
+            "Camera": "50 MP",
+            "Battery": "5000 mAh"
+        }
+    },
+    "s23": {
+        "name": "Samsung Galaxy S23",
+        "price": 699,
+        "old": 799,
+        "rating": 5,
+        "cat": "phones",
+        "img": "images/products/s23.jpg",
+        "specs": {
+            "Screen": "6.1 inch Dynamic AMOLED",
+            "Processor": "Snapdragon 8 Gen 2",
+            "RAM": "8 GB",
+            "Storage": "256 GB",
+            "Camera": "50 MP triple",
+            "Battery": "3900 mAh"
+        }
+    },
+    "iphonex": {
+        "name": "iPhone X",
+        "price": 350,
+        "rating": 4,
+        "cat": "phones",
+        "img": "images/products/iphonex.jpg",
+        "specs": {
+            "Screen": "5.8 inch OLED",
+            "Processor": "Apple A11 Bionic",
+            "RAM": "3 GB",
+            "Storage": "64 GB",
+            "Camera": "12 MP dual",
+            "Battery": "2716 mAh"
+        }
+    },
+    "iphone13": {
+        "name": "iPhone 13",
+        "price": 650,
+        "rating": 5,
+        "cat": "phones",
+        "img": "images/products/iphone13.jpg",
+        "specs": {
+            "Screen": "6.1 inch Super Retina XDR",
+            "Processor": "Apple A15 Bionic",
+            "RAM": "4 GB",
+            "Storage": "128 GB",
+            "Camera": "12 MP dual",
+            "Battery": "3240 mAh"
+        }
+    },
+    "ideapad": {
+        "name": "Lenovo IdeaPad 3",
+        "price": 450,
+        "rating": 4,
+        "cat": "laptops",
+        "img": "images/products/ideapad.jpg",
+        "specs": {
+            "Screen": "15.6 inch Full HD",
+            "Processor": "Intel Core i5",
+            "RAM": "8 GB",
+            "Storage": "512 GB SSD",
+            "Graphics": "Intel Iris Xe",
+            "Weight": "1.65 kg"
+        }
+    },
+    "xps13": {
+        "name": "Dell XPS 13",
+        "price": 999,
+        "old": 1199,
+        "rating": 5,
+        "cat": "laptops",
+        "img": "images/products/xps13.jpg",
+        "specs": {
+            "Screen": "13.4 inch FHD+",
+            "Processor": "Intel Core i7",
+            "RAM": "16 GB",
+            "Storage": "512 GB SSD",
+            "Battery": "Up to 12 hours",
+            "Weight": "1.17 kg"
+        }
+    },
+    "mbair": {
+        "name": "MacBook Air M2",
+        "price": 899,
+        "old": 999,
+        "rating": 5,
+        "cat": "laptops",
+        "img": "images/products/mbair.jpg",
+        "specs": {
+            "Screen": "13.6 inch Liquid Retina",
+            "Processor": "Apple M2",
+            "RAM": "8 GB",
+            "Storage": "256 GB SSD",
+            "Battery": "Up to 18 hours",
+            "Weight": "1.24 kg"
+        }
+    },
+    "mbpro": {
+        "name": "MacBook Pro 14 M3",
+        "price": 1499,
+        "rating": 5,
+        "cat": "laptops",
+        "img": "images/products/mbpro.jpg",
+        "specs": {
+            "Screen": "14.2 inch Liquid Retina XDR",
+            "Processor": "Apple M3",
+            "RAM": "16 GB",
+            "Storage": "512 GB SSD",
+            "Battery": "Up to 22 hours",
+            "Weight": "1.55 kg"
+        }
+    },
+    "jbl": {
+        "name": "JBL Tune 510BT",
+        "price": 40,
+        "rating": 4,
+        "cat": "headphones",
+        "img": "images/products/jbl.jpg",
+        "specs": {
+            "Type": "On-ear, wireless",
+            "Connection": "Bluetooth 5.0",
+            "Battery": "Up to 40 hours",
+            "Charging": "USB-C",
+            "Weight": "160 g"
+        }
+    },
+    "airpods": {
+        "name": "Apple AirPods Pro",
+        "price": 199,
+        "old": 249,
+        "rating": 5,
+        "cat": "headphones",
+        "img": "images/products/airpods.jpg",
+        "specs": {
+            "Type": "In-ear, wireless",
+            "Noise cancelling": "Yes",
+            "Battery": "Up to 6 hours (30 with case)",
+            "Charging": "MagSafe / USB-C",
+            "Water resistance": "IPX4"
+        }
+    },
+    "ath": {
+        "name": "Audio-Technica ATH-M50x",
+        "price": 150,
+        "rating": 4,
+        "cat": "headphones",
+        "img": "images/products/ath.jpg",
+        "specs": {
+            "Type": "Over-ear, wired",
+            "Driver": "45 mm",
+            "Cable": "Detachable",
+            "Use": "Studio monitoring",
+            "Weight": "285 g"
+        }
+    },
+    "sony": {
+        "name": "Sony WH-1000XM4",
+        "price": 250,
+        "old": 349,
+        "rating": 5,
+        "cat": "headphones",
+        "img": "images/products/sony.jpg",
+        "specs": {
+            "Type": "Over-ear, wireless",
+            "Noise cancelling": "Yes",
+            "Connection": "Bluetooth 5.0",
+            "Battery": "Up to 30 hours",
+            "Weight": "254 g"
+        }
+    },
+    "watchse": {
+        "name": "Apple Watch SE",
+        "price": 249,
+        "rating": 4,
+        "cat": "watches",
+        "img": "images/products/watchse.jpg",
+        "specs": {
+            "Size": "40 / 44 mm",
+            "Display": "Retina OLED",
+            "Sensors": "Heart rate",
+            "Water resistance": "50 m",
+            "Battery": "Up to 18 hours"
+        }
+    },
+    "watch7": {
+        "name": "Apple Watch Series 7",
+        "price": 299,
+        "rating": 4,
+        "cat": "watches",
+        "img": "images/products/watch7.jpg",
+        "specs": {
+            "Size": "41 / 45 mm",
+            "Display": "Always-On Retina",
+            "Sensors": "Heart rate, ECG, Blood oxygen",
+            "Water resistance": "50 m",
+            "Battery": "Up to 18 hours"
+        }
+    },
+    "watch8": {
+        "name": "Apple Watch Series 8 RED",
+        "price": 349,
+        "old": 399,
+        "rating": 5,
+        "cat": "watches",
+        "img": "images/products/watch8.jpg",
+        "specs": {
+            "Size": "41 / 45 mm",
+            "Display": "Always-On Retina",
+            "Sensors": "Heart rate, ECG, Temperature",
+            "Water resistance": "50 m",
+            "Battery": "Up to 18 hours"
+        }
+    },
+    "watch9": {
+        "name": "Apple Watch Series 9",
+        "price": 399,
+        "old": 499,
+        "rating": 5,
+        "cat": "watches",
+        "img": "images/products/watch9.jpg",
+        "specs": {
+            "Size": "41 / 45 mm",
+            "Display": "Always-On Retina, 2000 nits",
+            "Sensors": "Heart rate, ECG, Blood oxygen, Temperature",
+            "Water resistance": "50 m",
+            "Battery": "Up to 18 hours"
+        }
+    },
+    "canon": {
+        "name": "Canon EOS 2000D",
+        "price": 450,
+        "old": 520,
+        "rating": 4,
+        "cat": "cameras",
+        "img": "images/products/canon.jpg",
+        "specs": {
+            "Sensor": "24.1 MP APS-C",
+            "Video": "Full HD 1080p",
+            "Lens": "EF-S 18-55 mm",
+            "Screen": "3 inch LCD",
+            "Connectivity": "Wi-Fi, NFC"
+        }
+    },
+    "lumix": {
+        "name": "Panasonic Lumix G85",
+        "price": 699,
+        "rating": 5,
+        "cat": "cameras",
+        "img": "images/products/lumix.jpg",
+        "specs": {
+            "Sensor": "16 MP Micro Four Thirds",
+            "Video": "4K 30p",
+            "Stabilization": "5-axis in body",
+            "Screen": "3 inch touch, tilting",
+            "Weather sealed": "Yes"
+        }
+    },
+    "gopro": {
+        "name": "GoPro HERO12 Black",
+        "price": 349,
+        "old": 399,
+        "rating": 5,
+        "cat": "cameras",
+        "img": "images/products/gopro.jpg",
+        "specs": {
+            "Video": "5.3K 60 fps",
+            "Photo": "27 MP",
+            "Stabilization": "HyperSmooth 6.0",
+            "Waterproof": "10 m",
+            "Battery": "1720 mAh"
+        }
+    },
+    "seccam": {
+        "name": "Wi-Fi Security Camera",
+        "price": 45,
+        "rating": 3,
+        "cat": "cameras",
+        "img": "images/products/seccam.jpg",
+        "specs": {
+            "Resolution": "2K",
+            "Night vision": "Up to 10 m",
+            "Connection": "Wi-Fi 2.4 GHz",
+            "Storage": "microSD / Cloud",
+            "Use": "Indoor / Outdoor"
+        }
+    },
+    "flip6": {
+        "name": "JBL Flip 6",
+        "price": 99,
+        "old": 129,
+        "rating": 5,
+        "cat": "speakers",
+        "img": "images/products/flip6.jpg",
+        "specs": {
+            "Type": "Portable Bluetooth",
+            "Battery": "Up to 12 hours",
+            "Waterproof": "IP67",
+            "Power": "30 W",
+            "Weight": "550 g"
+        }
+    },
+    "homepod": {
+        "name": "Apple HomePod",
+        "price": 299,
+        "rating": 4,
+        "cat": "speakers",
+        "img": "images/products/homepod.jpg",
+        "specs": {
+            "Type": "Smart speaker",
+            "Assistant": "Siri",
+            "Audio": "Spatial audio",
+            "Connection": "Wi-Fi, Bluetooth 5.0",
+            "Weight": "2.3 kg"
+        }
+    },
+    "nestmini": {
+        "name": "Google Nest Mini",
+        "price": 49,
+        "rating": 4,
+        "cat": "speakers",
+        "img": "images/products/nestmini.jpg",
+        "specs": {
+            "Type": "Smart speaker",
+            "Assistant": "Google Assistant",
+            "Connection": "Wi-Fi, Bluetooth",
+            "Microphones": "3",
+            "Weight": "181 g"
+        }
+    },
+    "marshall": {
+        "name": "Marshall Acton III",
+        "price": 279,
+        "old": 329,
+        "rating": 5,
+        "cat": "speakers",
+        "img": "images/products/marshall.jpg",
+        "specs": {
+            "Type": "Home Bluetooth speaker",
+            "Power": "60 W",
+            "Connection": "Bluetooth 5.2, 3.5 mm",
+            "Controls": "Bass, treble, volume",
+            "Weight": "2.85 kg"
+        }
+    },
+    "ds4": {
+        "name": "Sony DualShock 4 Controller",
+        "price": 59,
+        "rating": 4,
+        "cat": "accessories",
+        "img": "images/products/ds4.jpg",
+        "specs": {
+            "Platform": "PlayStation 4 / PC",
+            "Connection": "Bluetooth, USB",
+            "Battery": "Up to 8 hours",
+            "Features": "Touch pad, light bar",
+            "Weight": "210 g"
+        }
+    },
+    "keychron": {
+        "name": "Keychron K2 Keyboard",
+        "price": 89,
+        "old": 99,
+        "rating": 5,
+        "cat": "accessories",
+        "img": "images/products/keychron.jpg",
+        "specs": {
+            "Type": "Mechanical, 75%",
+            "Switches": "Gateron Brown",
+            "Connection": "Bluetooth / USB-C",
+            "Backlight": "RGB",
+            "Battery": "4000 mAh"
+        }
+    },
+    "g305": {
+        "name": "Logitech G305 Mouse",
+        "price": 39,
+        "rating": 4,
+        "cat": "accessories",
+        "img": "images/products/g305.jpg",
+        "specs": {
+            "Type": "Wireless gaming mouse",
+            "Sensor": "HERO 12K DPI",
+            "Connection": "LIGHTSPEED 2.4 GHz",
+            "Battery": "Up to 250 hours",
+            "Weight": "99 g"
+        }
+    },
+    "powerbank": {
+        "name": "Power Bank 20000 mAh",
+        "price": 35,
+        "old": 45,
+        "rating": 4,
+        "cat": "accessories",
+        "img": "images/products/powerbank.jpg",
+        "specs": {
+            "Capacity": "20000 mAh",
+            "Output": "22.5 W fast charge",
+            "Ports": "USB-C, 2x USB-A",
+            "Cables": "3 built-in",
+            "Weight": "350 g"
+        }
+    }
+}

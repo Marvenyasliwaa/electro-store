@@ -1,0 +1,656 @@
+/* ==========================================================
+   Electro Store - External CSS
+   Colors: dark blue #1d4890, blue #2556a6, yellow #ffd200,
+           light blue background #eef8fd
+   ========================================================== */
+
+/* ---------- Element selectors ---------- */
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background-color: #eef8fd;
+  color: #1a1a1a;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+/* ---------- Top bar ---------- */
+.top-bar {
+  background-color: #1d4890;
+  color: white;
+  padding: 10px 0;
+  font-size: 14px;
+}
+
+.top-social {
+  float: right;
+}
+
+.top-social a {
+  color: white;
+  margin-left: 15px;
+  font-size: 16px;
+}
+
+.top-social a:hover {
+  color: #ffd200;
+}
+
+/* ---------- Header ---------- */
+#site-header {
+  background-color: #2556a6;
+  padding: 25px 0;
+}
+
+.logo {
+  display: block;
+  color: white;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.logo:hover {
+  color: white;
+}
+
+.logo img {
+  margin-right: 8px;
+}
+
+/* Search box (Bootstrap input group) */
+.search-box {
+  margin: 2px 0 10px 0;
+}
+
+.btn-search {
+  background-color: black;
+  color: white;
+  width: 70px;
+}
+
+.btn-search:hover {
+  background-color: #333333;
+  color: white;
+}
+
+/* Icons on the right of the header */
+.header-icons a {
+  float: right;
+  background-color: #1d4890;
+  color: white;
+  font-size: 20px;
+  padding: 10px 10px;
+  margin-left: 5px;
+}
+
+.header-icons a:hover {
+  color: #ffd200;
+}
+
+#cart-count {
+  background-color: #ffd200;
+  color: #1a1a1a;
+}
+
+/* ---------- Navigation (horizontal list with floats) ---------- */
+nav {
+  background-color: #1d4890;
+}
+
+.main-menu {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.main-menu li {
+  float: left;
+}
+
+.right-menu {
+  float: right;
+}
+
+.main-menu li a {
+  display: block;
+  color: white;
+  font-size: 18px;
+  padding: 20px 16px;
+}
+
+.main-menu li a.category {
+  padding-left: 0;
+}
+
+.main-menu li a:hover,
+.main-menu li a.active {
+  color: #ffd200;
+}
+
+/* ---------- Page ---------- */
+.page {
+  padding-top: 30px;
+}
+
+.block {
+  margin-bottom: 30px;
+}
+
+.section-title {
+  font-size: 24px;
+  color: #1a1a1a;
+  border-bottom: 2px solid #dde7f0;
+  padding-bottom: 12px;
+  margin: 10px 0 20px 0;
+}
+
+.see-all {
+  float: right;
+  font-size: 15px;
+  color: #2556a6;
+  margin-top: 6px;
+}
+
+/* ---------- Home: hero section ---------- */
+.hero {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 30px;
+}
+
+/* Market (category list) */
+.market h3 {
+  font-size: 20px;
+  border-bottom: 2px solid #eeeeee;
+  padding-bottom: 12px;
+  margin-top: 5px;
+}
+
+.market h3 .fa {
+  color: #ffd200;
+  margin-right: 5px;
+}
+
+.market ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.market li a {
+  display: block;
+  color: #1a1a1a;
+  font-size: 15px;
+  padding: 5px 0;
+  margin-bottom: 12px;
+}
+
+.market li a:hover,
+.market li a.current {
+  color: #2556a6;
+}
+
+.market li a:hover {
+  font-weight: bold;      /* bold on mouse hover (no HTML tag can do this) */
+}
+
+/* the colored circle around each category icon (circle = Bootstrap class img-circle) */
+.cat-icon {
+  color: #1d4890;
+  font-size: 20px;
+  padding: 10px 12px;
+  margin-right: 12px;
+}
+
+.market ul.plain li a {
+  padding: 4px 0;
+  margin-bottom: 6px;
+}
+
+/* Big banner: photo as background (background-image, background-repeat) */
+.banner {
+  background-color: #0d1b3c;
+  background-repeat: no-repeat;
+  height: 460px;
+  padding: 40px 30px;
+  margin-bottom: 20px;
+}
+
+/* dark see-through panel (RGBA color) so the text is easy to read */
+.banner-text {
+  background-color: rgba(13, 27, 60, 0.78);
+  border-left: 6px solid #ffd200;
+  color: white;
+  width: 75%;
+  padding: 25px;
+  margin-top: 150px;
+}
+
+.banner-tag {
+  color: #ffd200;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.banner-text h2 {
+  font-size: 38px;
+  color: white;
+  margin: 0 0 10px 0;
+}
+
+.banner-text p {
+  font-size: 16px;
+  margin-bottom: 18px;
+}
+
+/* Three promo boxes */
+.promo {
+  display: block;
+  height: 140px;
+  margin-bottom: 20px;
+  padding: 15px;
+  background-color: #1a1a1a;
+  background-repeat: no-repeat;
+  border-bottom: 4px solid #ffd200;
+}
+
+.promo:hover {
+  border-bottom: 4px solid white;
+}
+
+.promo-text {
+  float: right;
+  text-align: right;
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 10px 14px;
+  margin-top: 20px;
+}
+
+/* child combinator (>): only the product name, not the <b> inside "Buy Now" */
+.promo-text > b {
+  color: white;
+  font-size: 22px;
+}
+
+.buy-now {
+  font-size: 12px;
+  color: #ffd200;
+}
+
+/* ---------- Product cards (box model) ---------- */
+.product {
+  background-color: white;
+  border: 1px solid white;
+  padding: 15px;
+  margin-bottom: 25px;
+}
+
+.product:hover {
+  border: 1px solid #2556a6;
+}
+
+.product img {
+  width: 100%;
+  border: 2px solid transparent;
+}
+
+.product .text-right {
+  margin-bottom: 5px;
+}
+
+/* "Sale!" label (Bootstrap label class) */
+.label-sale {
+  background-color: #1a1a1a;
+  font-size: 13px;
+}
+
+.stars {
+  color: #ffc107;
+  font-size: 13px;
+}
+
+/* space between the photo and the stars (on the card only) */
+.product .stars {
+  margin-top: 10px;
+}
+
+.product-title {
+  font-size: 16px;
+  height: 40px;          /* room for two lines: all cards stay the same height */
+  margin: 6px 0;
+}
+
+.product-title a {
+  color: #1a1a1a;
+}
+
+.product-title a:hover {
+  color: #2556a6;
+}
+
+.price {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.old-price {
+  color: #bbbbbb;
+  margin-right: 8px;
+}
+
+.new-price {
+  color: #1d4890;
+}
+
+.btn-cart {
+  background-color: #2556a6;
+  color: white !important;      /* white text in every state (!important rule) */
+  width: 100%;
+}
+
+.btn-cart:hover {
+  background-color: #1d4890;
+}
+
+.btn-yellow {
+  background-color: #ffd200;
+  color: #1a1a1a;
+  padding: 8px 25px;
+}
+
+.btn-yellow:hover {
+  background-color: #f0c400;
+  color: #1a1a1a;
+}
+
+/* ---------- Product details box ---------- */
+#details {
+  background-color: white;
+  border-top: 4px solid #2556a6;
+  padding: 25px;
+  margin-bottom: 30px;
+}
+
+#details .price {
+  font-size: 24px;
+}
+
+/* ---------- Tables ---------- */
+.store-table {
+  background-color: white;
+}
+
+.store-table th {
+  background-color: #2556a6;
+  color: white;
+}
+
+/* ---------- Forms ---------- */
+.form-box {
+  background-color: white;
+  padding: 25px;
+  margin-bottom: 30px;
+}
+
+.form-box label {
+  display: block;
+  margin-top: 10px;
+}
+
+.form-box .field {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #cccccc;
+}
+
+.inline {
+  display: inline !important;
+  font-weight: normal;
+}
+
+/* ---------- Social icons (About page) ---------- */
+.social {
+  font-size: 48px;
+  margin-right: 15px;
+}
+
+.facebook  { color: #1877f2; }
+.instagram { color: #d62976; }
+
+.facebook:hover  { color: #0d5bc4; }
+.instagram:hover { color: #a81d5a; }
+
+/* ---------- Footer ---------- */
+footer {
+  background-color: #1d4890;
+  color: white;
+  padding: 30px 0 10px 0;
+  margin-top: 20px;
+}
+
+footer h4 {
+  color: #ffd200;
+  margin-bottom: 15px;
+}
+
+footer a {
+  color: white;
+}
+
+footer a:hover {
+  color: #ffd200;
+}
+
+.footer-links {
+  list-style-type: none;
+  padding: 0;
+}
+
+.footer-links li a {
+  display: block;
+  padding: 3px 0;
+}
+
+.copyright {
+  text-align: center;
+  border-top: 1px solid #3a63a8;
+  padding-top: 12px;
+  margin-top: 15px;
+}
+
+/* ---------- Contact page ---------- */
+.contact-table td {
+  border-top: none !important;
+}
+
+.contact-table .fa {
+  color: #2556a6;
+  font-size: 22px;
+}
+
+/* ---------- Wishlist ---------- */
+.btn-wish {
+  float: right;
+  background-color: white;
+  border: none;
+  color: #e0245e;
+  font-size: 18px;
+  padding: 0;
+}
+
+.btn-wish:hover {
+  color: #a3123f;
+}
+
+.wish-title {
+  color: #e0245e;
+}
+
+#wish-count {
+  background-color: #ffd200;
+  color: #1a1a1a;
+}
+
+#wishlist .btn {
+  margin-right: 5px;
+}
+
+#wishlist .btn-cart {
+  width: auto;          /* not full width inside the table */
+}
+
+/* ---------- Card payment (checkout) ---------- */
+.card-visa   { color: #1a1f71; font-size: 20px; }
+.card-master { color: #eb001b; font-size: 20px; }
+
+#card-form {
+  background-color: #f4f7fb;
+  border: 1px solid #dde7f0;
+  padding: 10px 15px;
+  margin-top: 10px;
+}
+
+.card-note {
+  color: #2e7d32;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+/* ---------- About page ---------- */
+.about-lead {
+  color: #2556a6;
+  font-size: 19px;
+}
+
+.about-img {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.feature {
+  background-color: white;
+  border-bottom: 4px solid #ffd200;
+  padding: 25px 20px;
+  margin-bottom: 20px;
+  height: 200px;
+  text-align: center;
+}
+
+.feature .fa {
+  color: #2556a6;
+  font-size: 40px;
+}
+
+.about-tag {
+  color: #ffd200;
+}
+
+/* ---------- Advertisement bar (home page) ---------- */
+.ad-bar {
+  background-color: #0d1b3c;
+  border-left: 6px solid #ffd200;
+  color: white;
+  padding: 15px 20px;
+  margin-bottom: 25px;
+}
+
+.ad-close {
+  float: right;
+  background-color: #0d1b3c;
+  border: none;
+  color: white;
+  font-size: 26px;
+  padding: 0 5px;
+}
+
+.ad-close:hover {
+  color: #ffd200;
+}
+
+.ad-img {
+  border: 2px solid #ffd200;
+}
+
+/* the cells of the moving ad, side by side */
+.ad-table td {
+  padding: 0 20px;
+}
+
+.ad-tag {
+  color: #ffd200;
+  margin: 5px 0;
+}
+
+.ad-title {
+  color: white;
+  margin: 0 0 5px 0;
+}
+
+.ad-price {
+  font-size: 18px;
+  margin: 0;
+}
+
+.ad-price del {
+  color: #bbbbbb;
+}
+
+.ad-price b {
+  color: #ffd200;
+  font-size: 22px;
+}
+
+
+/* ---------- Cart / wishlist panels (open from the header icons) ---------- */
+.panel-box {
+  background-color: white;
+  border-top: 4px solid #2556a6;
+  padding: 20px 25px;
+  margin-bottom: 30px;
+}
+
+.panel-close {
+  float: right;
+  background-color: white;
+  border: none;
+  color: #1a1a1a;
+  font-size: 28px;
+  padding: 0 5px;
+}
+
+.panel-close:hover {
+  color: #e0245e;
+}
+
+/* ---------- Admin panel ---------- */
+.admin-login {
+  max-width: 450px;
+  margin: 0 auto 30px auto;
+}
+
+.admin-table td {
+  vertical-align: middle !important;
+}
+
+.small-field {
+  width: 80px;
+  padding: 4px;
+  border: 1px solid #cccccc;
+}
+
+.admin-inline {
+  white-space: nowrap;
+}
+
+#d-desc {
+  color: #555555;
+}
+
+/* Tablets: smaller header icons so they stay on one line */
+@media (min-width: 768px) and (max-width: 991px) {
+  .header-icons a {
+    font-size: 16px;
+    padding: 8px 6px;
+    margin-left: 3px;
+  }
+}

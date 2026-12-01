@@ -1,0 +1,10 @@
+2026-11-27 18:04|Sara Ahmed|07501234567|Erbil|Ankawa, Erbil|Cash on delivery|MacBook Air M2 ($899), Sony WH-1000XM4 ($250)|1149
+2026-11-29 23:32|Marvinya|07508765456|Erbil|erbil-ankawa|Cash on delivery|Apple AirPods Pro x1|199
+2026-11-29 23:33|Marvinya|07508765456|Erbil|erbil-ankawa|Cash on delivery|Samsung Galaxy S23 x2|1258.2
+2026-11-29 23:56|Marvinya|07508765456|Erbil|erbil-ankawa|Cash on delivery|Samsung Galaxy S23 x2|1258.2
+2026-11-30 00:03|Marvinya|07508765456|Erbil|ankawa|Card on delivery|Sony DualShock 4 Controller x1|59
+2026-11-30 00:11|Marvinya|07508765456|Erbil|ankawa|Card on delivery|Sony DualShock 4 Controller x1|59
+2026-11-30 01:06|ranya|07508765456|Erbil|ankawa|Cash on delivery|Samsung Galaxy S23 x1|699
+2026-11-30 01:06|yousif|07508765456|Erbil|baghdeda|Cash on delivery|Sony WH-1000XM4 x1, Apple Watch Series 8 RED x1|599
+2026-11-30 01:07|karam|07508765456|Erbil|ankawa|Cash on delivery|Apple Watch Series 9 x1|399
+2026-11-30 23:53|Marvinya|07508765456|Erbil|ankawa|Cash on delivery|Samsung Galaxy S23 x1|699
